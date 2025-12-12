@@ -1,0 +1,101 @@
+.navmenu ul li a {
+  padding: 8px 18px;
+  border-radius: 24px;
+  color: #2d296a;
+  font-weight: 500;
+  transition: background 0.3s, color 0.3s;
+  margin: 0 6px;
+  text-decoration: none;
+  position: relative;
+  overflow: hidden;
+}
+.navmenu ul li a.active,
+.navmenu ul li a:hover {
+  background: #2d296a;
+  color: #fff;
+}
+.header {
+  background: rgba(255, 255, 255, 0.7);
+  backdrop-filter: blur(10px);
+  box-shadow: 0 4px 24px rgba(0,0,0,0.07);
+  border-bottom: 1px solid rgba(200,200,200,0.2);
+  transition: background 0.3s;
+}
+.header-scrolled {
+  background: rgba(255,255,255,0.95);
+  box-shadow: 0 2px 12px rgba(0,0,0,0.08);
+}
+.logo .sitename {
+  font-family: 'Playfair Display', serif;
+  font-size: 2rem;
+  letter-spacing: 2px;
+  color: #222;
+  margin: 0;
+  font-weight: 700;
+  transition: color 0.3s;
+}
+.logo:hover .sitename {
+  color: #405a5c;
+}
+.navmenu ul ul {
+  background: #fff;
+  border-radius: 12px;
+  box-shadow: 0 8px 32px rgba(0,0,0,0.08);
+  padding: 10px 0;
+}
+.navmenu ul ul li a {
+  color: #222;
+  padding: 8px 24px;
+  border-radius: 8px;
+  transition: background 0.2s;
+}
+.navmenu ul ul li a:hover {
+  background: #f0f0f0;
+  color: #405a5c;
+}
+.mobile-nav-toggle {
+  font-size: 2rem;
+  color: #222;
+  cursor: pointer;
+  transition: color 0.3s;
+}
+.mobile-nav-toggle:hover {
+  color: #405a5c;
+}
+.navmenu ul li:last-child a {
+  background: linear-gradient(90deg, #2d296a 0%, #2d296a 100%);
+  color: #fff;
+  border-radius: 24px;
+  padding: 8px 22px;
+  margin-left: 12px;
+  font-weight: 600;
+  box-shadow: 0 2px 8px rgba(0,123,255,0.08);
+  transition: background 0.3s;
+}
+.navmenu ul li:last-child a:hover {
+  background: linear-gradient(90deg, #a02c2c 0%, #2d296a 100%);
+}
+.navmenu ul li a {
+  position: relative;
+  overflow: hidden;
+}
+.navmenu ul li a::after {
+  content: '';
+  display: block;
+  width: 0;
+  height: 2px;
+  background: #a02c2c;
+  transition: width 0.3s;
+  position: absolute;
+  left: 0;
+  bottom: 0;
+}
+.navmenu ul li a:hover::after,
+.navmenu ul li a.active::after {
+  width: 100%;
+}
+.logo img {
+  vertical-align: middle;
+}
+
+

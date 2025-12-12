@@ -1,0 +1,17 @@
+.hero-led-bar {
+  position: absolute;
+  left: 0;
+  bottom: 0;
+  width: 100vw;
+  pointer-events: none;
+  z-index: 2;
+}
+.tube-light {
+  animation: tube-pulse 2s ease-in-out infinite;
+}
+
+@keyframes tube-pulse {
+  0%   { opacity: 0.4; }
+  50%  { opacity: 2; }
+  100% { opacity: 0.4; }
+}
